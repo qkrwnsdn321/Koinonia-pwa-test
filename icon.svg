@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#e9d5d6"/>
+  <circle cx="256" cy="214" r="132" fill="#fffafa"/>
+  <text x="256" y="414" text-anchor="middle" font-family="Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="7" fill="#674e51">KOINONIA</text>
+</svg>

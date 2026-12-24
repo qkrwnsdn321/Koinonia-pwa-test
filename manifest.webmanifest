@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "KOINONIA ART STUDIO",
+  "short_name": "KOINONIA",
+  "description": "KOINONIA ART STUDIO PWA 설치 테스트",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9d5d6",
+  "theme_color": "#e9d5d6",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
